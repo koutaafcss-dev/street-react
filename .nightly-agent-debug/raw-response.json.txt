@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"Files are truncated and cannot be safely updated to remove calendar and simplify profile.","safe":false,"files":[]}
