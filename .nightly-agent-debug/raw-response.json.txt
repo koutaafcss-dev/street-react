@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"The code contains truncated files and cannot be safely updated without the risk of losing important context or functionality, specifically in src/App.jsx and src/components/Sidebar.jsx. Thus, safe change cannot be made.","safe":false,"files":[]}
