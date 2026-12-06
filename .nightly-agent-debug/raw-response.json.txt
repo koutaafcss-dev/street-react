@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"Files contain truncations, cannot safely modify both Sidebar and ProfileTab without risk. Update not possible.","safe":false,"files":[]}
