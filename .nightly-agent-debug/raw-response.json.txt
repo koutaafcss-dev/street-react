@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"The changes needed to be made in the truncated files cannot be safely reconstructed. Returning safe=false due to truncation.","safe":false,"files":[]}
