@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"ProfileTab.jsx includes components and features not affected by the issue; no changes needed.","safe":false,"files":[]}
