@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"No changes were needed because the specified components to simplify are not available in the allowed files or need the entire file which can't be reconstructed safely.","safe":false,"files":[]}
