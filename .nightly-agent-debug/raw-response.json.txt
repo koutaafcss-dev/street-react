@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"The implementation structure is truncated, making it unsafe to make modifications to files. Therefore, I cannot apply the required changes safely.","safe":false,"files":[]}
