@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"Multiple elements need to be removed from the Profile view but we cannot reconstruct the full updated file for src/App.jsx, therefore safe=false.","safe":false,"files":[]}
