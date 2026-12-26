@@ -1,1 +1,1 @@
-{"summary":"Files are truncated, cannot safely reconstruct updated files.","safe":false,"files":[]}
+{"summary":"カレンダー、TODAY、気分、常時オンライン表示を削除したが、ProfileTab.jsxの変更は必要ありませんでした。","safe":false,"files":[]}
